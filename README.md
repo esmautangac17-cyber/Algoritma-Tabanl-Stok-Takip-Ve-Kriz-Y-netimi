@@ -1,0 +1,1 @@
+# Algoritma-Tabanl-Stok-Takip-Ve-Kriz-Y-netimi
